@@ -1,0 +1,6 @@
+com.vmreader.test.app-annotation-experimental-1.3.0-0 /home/vik/.gradle/caches/9.0-milestone-1/transforms/8586089212da9d051e324c7836713f0a/transformed/annotation-experimental-1.3.0/res
+com.vmreader.test.app-core-1.5.0-1 /home/vik/.gradle/caches/9.0-milestone-1/transforms/90e6067981eef8661bc7ce558db938a3/transformed/core-1.5.0/res
+com.vmreader.test.app-androidTest-2 /home/vik/projects/VMReader/app/build/generated/res/resValues/androidTest/debug
+com.vmreader.test.app-mergeDebugAndroidTestResources-3 /home/vik/projects/VMReader/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.vmreader.test.app-mergeDebugAndroidTestResources-4 /home/vik/projects/VMReader/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.vmreader.test.app-merged_res-5 /home/vik/projects/VMReader/app/build/intermediates/merged_res/debugAndroidTest
